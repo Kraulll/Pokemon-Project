@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Pokedex</title>
+    <link rel="stylesheet" href="./Pokecard.css" />
+    <!-- React + Babel CDN links -->
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <!-- Your components -->
+   <script type="text/babel" src="./Pokecard.js"></script>
+<script type="text/babel" src="./Pokedex.js"></script>
+<script type="text/babel" src="./Pokegame.js"></script>
+<script type="text/babel" src="./App.js"></script>
+
+    <!-- Render the app -->
+    <script type="text/babel">
+  const root = ReactDOM.createRoot(document.getElementById("root"));
+  root.render(<App />);
+</script>
+  </body>
+</html>
